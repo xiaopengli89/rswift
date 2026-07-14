@@ -207,6 +207,7 @@ func launchMacOS(_ config: HostConfig) {
         backing: .buffered, defer: false
     )
     window.contentViewController = controller
+    window.setContentSize(NSSize(width: config.width, height: config.height))
     window.title = config.title
     window.center()
 
@@ -246,6 +247,7 @@ func launchMacOS(_ config: HostConfig) {
             backing: .buffered, defer: false
         )
         win.contentViewController = ctrl
+        win.setContentSize(NSSize(width: w, height: h))
         win.title = title
         win.center()
         win.makeKeyAndOrderFront(nil)

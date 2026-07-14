@@ -9,7 +9,7 @@ fn main() {
             txt!("Count: {}", count.get())
                 .bold()
                 .size(64.0)
-                .foreground(if count.get() >= 0 { WHITE } else { RED }),
+                .color(if count.get() >= 0 { DARKER } else { RED }),
             divider(),
             button("+1", count.increment()),
             button("-1", count.decrement()),
@@ -18,6 +18,6 @@ fn main() {
             txt!("State lives in Rust. Rendering by SwiftUI.").style(Caption),
         ]
         .padding(24.0)
-        .bg(DARKER)
+        .bg(WHITE)
     });
 }
